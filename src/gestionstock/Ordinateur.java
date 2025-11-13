@@ -15,7 +15,7 @@ public class Ordinateur {
 		this.stockage = stockage;
 		
 	}
-//getteur et setteur
+//getteur ,setteur
 	
 	public String getMarque() {
 		return marque;
